@@ -43,9 +43,3 @@
     </tr>
   </table>
 </div>
-
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=inerttila&theme=github-compact&hide_border=true" alt=" GitHub activity graph" />
-</p>
-
