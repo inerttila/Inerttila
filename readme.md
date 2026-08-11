@@ -49,7 +49,3 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=inerttila&theme=github-compact&hide_border=true" alt=" GitHub activity graph" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=inerttila&hide_border=true" alt=" GitHub streak" />
-</p>
-
